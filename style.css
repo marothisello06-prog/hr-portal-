@@ -1,0 +1,76 @@
+            /* RESET */ 
+            * { 
+                margin:0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            /* BODY */ 
+            body {
+                font-family: Arial, Helvetica, sans-serif;
+                line-height: 1.6;
+                background: #4d7399;
+                color: #333;
+            }
+            /* NAVIGATION */ 
+            nav {
+                background: #16324f;
+                display: flex;
+                justify-content: center;
+            }
+            nav a{
+                color: white;
+                padding: 15px 20px;
+                text-decoration: none;
+                display: block;
+            }
+            nav a:hover {
+                background: #0f2235;
+            }
+            /* SECTION */
+            section { padding: 40px;
+                margin: 20px;
+                background: #fbfbfc;
+                border-radius: 10px;
+            }
+            /* HEADINGS */ 
+            h2 {
+                margin-bottom: 15px;
+                color: #1e3a5f;
+            }
+            /* JOB LIST */ 
+            ol {
+                margin-top: 10px;
+                padding-left: 20px;
+            }
+            ol li {
+                margin-bottom: 8px;
+            }
+            /* STAFF IMAGES */ 
+            .staff members img {
+                width: 200px;
+                height: 200px;
+                border-radius: 50%;
+                object-fit: cover;
+                border: 4px  solid #1e3a5f;
+                transition: transform 0.3s;
+            }
+            .staff members img:hover {
+                transform: scale(1.05);
+            }
+            /* VIDEO */
+            video {
+                width: 100%;
+                max-width: 10PX;
+                border-radius: 600px;
+                margin-top: 15px;
+            }
+            /* FOOTER */
+            footer {
+                text-align: center;
+                padding: 20px;
+                background: #1e3a5f;
+                color: white;
+                margin-top: 20px;
+            } 
+        
+            
